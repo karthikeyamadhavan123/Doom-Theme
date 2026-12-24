@@ -18,6 +18,7 @@ First release of Doom Theme.
 - JetBrains Mono, bundled.
 - Yaru-viridian as the icon theme. It is not bundled. The installer applies it
   when it is present on the system.
+- Doom-Cursor as the cursor theme, a separate project, applied the same way.
 - An installer with backups, and an uninstaller that restores previous settings.
 
 ### Known gaps

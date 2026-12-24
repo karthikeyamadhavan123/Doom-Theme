@@ -8,5 +8,5 @@ Encoding=UTF-8
 GtkTheme=Doom-Theme
 MetacityTheme=Doom-Theme
 IconTheme=Yaru-viridian
-CursorTheme=Everforest-cursors
+CursorTheme=Doom-Cursor
 ButtonLayout=close,minimize,maximize:menu

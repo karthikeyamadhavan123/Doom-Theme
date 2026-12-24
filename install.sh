@@ -27,6 +27,7 @@ umask 022
 NAME="Doom-Theme"
 VERSION="1.0.0"
 ICON_THEME="Yaru-viridian"   # not bundled; applied only if it is installed
+CURSOR_THEME="Doom-Cursor"   # not bundled; applied only if it is installed
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
@@ -274,7 +275,12 @@ if find_theme "$ICON_THEME"; then
 else
   warn "Icon theme '$ICON_THEME' is not installed. Your current icons will be used. To get it: sudo apt install yaru-theme-icon, then run ./install.sh --apply"
 fi
-find_theme "Everforest-cursors" || warn "Cursor theme 'Everforest-cursors' (named in index.theme) is not installed. Your current cursor will be used."
+HAVE_CURSOR=0
+if find_theme "$CURSOR_THEME"; then
+  HAVE_CURSOR=1
+else
+  warn "Cursor theme '$CURSOR_THEME' is not installed. Your current cursor will be used. To get it: put the $CURSOR_THEME folder in ~/.icons, then run ./install.sh --apply"
+fi
 
 # ---------- desktop settings (only with consent) ----------
 do_apply=0
@@ -335,6 +341,10 @@ if [[ "$DESKTOP" == *Cinnamon* ]]; then
   set_key org.cinnamon.theme name "$NAME"
   set_key org.gnome.desktop.interface gtk-theme "$NAME"
   if [ "$HAVE_ICONS" = 1 ]; then set_key org.cinnamon.desktop.interface icon-theme "$ICON_THEME"; fi
+  if [ "$HAVE_CURSOR" = 1 ]; then
+    set_key org.cinnamon.desktop.interface cursor-theme "$CURSOR_THEME"
+    set_key org.gnome.desktop.interface cursor-theme "$CURSOR_THEME"
+  fi
   if [ "$DO_FONTS" = 1 ]; then
     set_key org.cinnamon.desktop.interface font-name "JetBrains Mono 14"
     set_key org.cinnamon.desktop.wm.preferences titlebar-font "JetBrains Mono Bold 14"
@@ -349,6 +359,7 @@ elif [[ "$DESKTOP" == *GNOME* ]]; then
   set_key org.gnome.desktop.interface color-scheme "prefer-dark"
   set_key org.gnome.desktop.wm.preferences theme "$NAME"
   if [ "$HAVE_ICONS" = 1 ]; then set_key org.gnome.desktop.interface icon-theme "$ICON_THEME"; fi
+  if [ "$HAVE_CURSOR" = 1 ]; then set_key org.gnome.desktop.interface cursor-theme "$CURSOR_THEME"; fi
   if key_ok org.gnome.shell.extensions.user-theme name; then
     set_key org.gnome.shell.extensions.user-theme name "$NAME"
   else

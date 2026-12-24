@@ -94,6 +94,10 @@ Do this before you run the installer. When you let the installer change your des
 
 To set it by hand: **Themes → Icons → Yaru-viridian**.
 
+### Cursor
+
+The matching cursor is **Doom-Cursor**, a separate theme. Put its folder in `~/.icons` before you run the installer, and it is applied and restored the same way as the icons. Press `Ctrl+Alt+Esc` afterwards: Cinnamon can keep showing the old cursor until it restarts.
+
 ---
 
 ## Colour palette
@@ -389,7 +393,7 @@ The theme does not need the wallpaper. If you do not want it, run the installer 
 | Theme                | Type         |
 | -------------------- | ------------ |
 | `Yaru-viridian`      | Icon theme   |
-| `Everforest-cursors` | Cursor theme |
+| `Doom-Cursor`        | Cursor theme |
 
 Install these separately if you want the exact icon and pointer appearance. Without them your desktop falls back to whatever icon and cursor themes you already have. Everything else still works.
 

@@ -126,7 +126,7 @@ Note on `preview/design-reference.png` and `preview/doom-theme-desktop.png`: the
 | Theme                | Type         | Setting        |
 | -------------------- | ------------ | -------------- |
 | `Yaru-viridian`      | Icon theme   | `IconTheme=`   |
-| `Everforest-cursors` | Cursor theme | `CursorTheme=` |
+| `Doom-Cursor`        | Cursor theme | `CursorTheme=` |
 
 Users install these separately. Doom Theme makes no licensing claim over either, and nothing in this repository redistributes them.
 
@@ -159,7 +159,7 @@ Modified in November and December 2026. See `CHANGELOG.md` for the list of chang
 | Bundled fonts                                 | SIL Open Font License 1.1, per `fonts/OFL-JetBrainsMono.txt` |
 | `install.sh`, documentation, previews         | GPL-3.0, by the maintainer's decision — see section 5        |
 | Wallpaper                                     | GPL-3.0 — see section 7                                      |
-| `Yaru-viridian`, `Everforest-cursors`         | Not bundled; not covered                                     |
+| `Yaru-viridian`, `Doom-Cursor`                | Not bundled; not covered                                     |
 
 The root `LICENSE` does **not** automatically cover every file in this repository.
 
