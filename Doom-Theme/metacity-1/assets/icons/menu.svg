@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Original Doom Theme crest: a gold keep on a green shield, held in a steel rim -->
+  <defs>
+    <linearGradient id="steel" x1="10" y1="4" x2="38" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7E9E3"/>
+      <stop offset="0.4" stop-color="#AEB7B0"/>
+      <stop offset="1" stop-color="#46534A"/>
+    </linearGradient>
+  </defs>
+  <!-- steel rim -->
+  <path d="M24 2 L43 7.5 V23 C43 34 35.2 41.6 24 46.5 C12.8 41.6 5 34 5 23 V7.5 Z" fill="url(#steel)"/>
+  <!-- dark seat between rim and field -->
+  <path d="M24 5 L40.2 9.7 V23 C40.2 32.5 33.6 39.1 24 43.5 C14.4 39.1 7.8 32.5 7.8 23 V9.7 Z" fill="#101412"/>
+  <!-- green field, split down the middle -->
+  <path d="M24 6.6 L38.7 10.9 V23 C38.7 31.6 32.7 37.7 24 41.8 Z" fill="#24513B"/>
+  <path d="M24 6.6 L9.3 10.9 V23 C9.3 31.6 15.3 37.7 24 41.8 Z" fill="#347A55"/>
+  <!-- keep -->
+  <path d="M15.5 13.5 H19.2 V16.6 H22.1 V13.5 H25.9 V16.6 H28.8 V13.5 H32.5 V21 H30.4 V34.4 H17.6 V21 H15.5 Z" fill="#D0B477"/>
+  <path d="M24 13.5 H25.9 V16.6 H28.8 V13.5 H32.5 V21 H30.4 V34.4 H24 Z" fill="#B69A58"/>
+  <!-- gate and arrow slit -->
+  <path d="M21 34.4 V28.6 A3 3 0 0 1 27 28.6 V34.4 Z" fill="#101412"/>
+  <rect x="23.1" y="19.6" width="1.8" height="4.2" fill="#101412"/>
+</svg>
